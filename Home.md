@@ -11,7 +11,7 @@ The library is currently in development and not all planned core features have b
 **Target Alpha release date** - **Forth Quarter 2023**
 
 ## Core features available
-These are the current features that have been implements for the 1.0v Alpha release.
+These are the current features that have been implements for the Alpha 1.0v release.
 
 ### Global
 * Components 
