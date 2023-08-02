@@ -6,10 +6,9 @@ Once KatsuJS is in Alpha, I will start writing the documentation for the for the
 
 Current Version: **Indev**
 
-The library is currently in development and not all planned core features have been implemented as of yet.
-Once all features have been done and all major bugs the been fixed, this library will be put in Alpha for bug fixing.
+The library is currently in development and not all planned core features have been implemented as of yet. Once all features have been done and all major bugs the been fixed, this library will be put in Alpha for bug fixing. There is very few core features left to be implemented and it is mostly in working condition.
 
-**Target release date** - between **September 2023** and **November 2023**
+**Target Alpha release date** - between **September 2023** and **November 2023**
 
 ## Core features available
 These are the current features that have been implements for the 1.0v Alpha release.
