@@ -1,10 +1,14 @@
-# Welcome to the katsuJS wiki!
+# Welcome to the KatsuJS wiki!
+
+This wiki is for the documentation and changelog for the front-end javascript library.
 
 Current Version: **Indev**
 
-## Core features implemented
+## Core features available
+These are the current features that have been implements for the 1.0v Alpha release.
+
 ### Global
-* Components
+* Components 
 * Init function
 * State Management
 
@@ -30,3 +34,7 @@ Current Version: **Indev**
 * class
 * if
 * else
+
+## Core features to be implemented
+### Global
+* Lifecycle hooks
