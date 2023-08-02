@@ -2,7 +2,11 @@
 
 This wiki is for the documentation and changelog for the front-end javascript library.
 
+Once KatsuJS is in Alpha, I will start writing the documentation for the for the use of KatsuJS.
+
 Current Version: **Indev**
+
+The library is currently in development and not all planned core features have been implemented.
 
 ## Core features available
 These are the current features that have been implements for the 1.0v Alpha release.
