@@ -2,7 +2,7 @@
 
 Current Version: **Indev**
 
-## Status of core features
+## Core features implemented
 ### Global
 * Components
 * Init function
