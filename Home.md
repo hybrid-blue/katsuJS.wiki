@@ -8,7 +8,7 @@ Current Version: **Indev**
 * Init function
 * State Management
 
-## Controller
+### Controller
 * Data
 * "Functional" Data
 * Events
