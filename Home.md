@@ -18,10 +18,10 @@ These are the current features that have been implements for the Alpha 1.0v rele
 * Init function
 * State Management
 * Lifecycle hooks
-* * $preCreated
-* * $created
-* * $preUpdate
-* * $updated
+ * $preCreated
+ * $created
+ * $preUpdate
+ * $updated
 
 ### Controller
 * Data
