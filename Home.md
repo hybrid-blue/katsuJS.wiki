@@ -50,3 +50,4 @@ These are the current features that have been implements for the Alpha 1.0v rele
 ## Core features to be implemented
 ### Global
 * Lifecycle hooks
+  * destoryed
